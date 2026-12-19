@@ -1,0 +1,21 @@
+# Build outputs
+build/
+*.o
+*.so
+*.apk
+*.apk.idsig
+*.dex
+*.class
+
+# Signing keys (generated locally if missing)
+*.keystore
+*.jks
+
+# Editor / IDE / tooling metadata
+.vscode/
+.idea/
+.github/modernize/
+*.swp
+*~
+.DS_Store
+Thumbs.db
